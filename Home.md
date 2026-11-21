@@ -11,7 +11,7 @@ This is a place to document the configurations the script sets and provide infor
 3. [Disable Powershell Telemetry](3.-Disable-Powershell-Telemetry)
 4. [Disable Hibernation](4.-Disable-Hibernation)
 5. [Disable Memory Compression](5.-Disable-Memory-Compression)
-6. [bcdedit Settings](6.-bcdedit-Settings)
+6. [bcdedit Settings](6.-BCDedit-Settings)
 7. [FSutil](7.-FileSystem-Settings)
 8. [Network Settings](8.-Network-Settings)
 9. [Registry Changes](8.1-Registry-Changes)
