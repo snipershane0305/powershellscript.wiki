@@ -19,4 +19,4 @@ This is a place to document the configurations the script sets and provide infor
 11. [Scheduled Tasks](8.3-Scheduled-Tasks)
 12. [Trace Loggers](8.4-Trace-Logger)
 13. [Power Plan](8.5-Power-Plan)
-14. [System Cleanup](8.6.-System-Cleanup): final part of the script
+14. [System Cleanup](8.6.-System-Cleanup)
