@@ -8,7 +8,7 @@ This is a place to document the configurations the script sets and provide infor
 
 1. [Maintenance](1.-Maintenance)
 2. [Information](2.-Information)
-3. [Disable Powershell Telemetry](3-Disable-Powershell-Telemetry)
+3. [Disable Powershell Telemetry](3.-Disable-Powershell-Telemetry)
 4. [Disable Hibernation](4-Disable-Hibernation)
 5. [Disable Memory Compression](5-Disable-Memory-Compression)
 6. [bcdedit Settings](6-bcdedit-Settings)
