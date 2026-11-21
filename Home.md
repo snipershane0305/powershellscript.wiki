@@ -12,7 +12,7 @@ This is a place to document the configurations the script sets and provide infor
 4. [Disable Hibernation](4.-Disable-Hibernation)
 5. [Disable Memory Compression](5.-Disable-Memory-Compression)
 6. [bcdedit Settings](6.-BCDedit-Settings)
-7. [FSutil](7.-FileSystem-Settings)
+7. [FileSytem Settings](7.-FileSystem-Settings)
 8. [Network Settings](8.-Network-Settings)
 9. [Registry Changes](8.1-Registry-Changes)
 10. [Reserved Storage](8.2-Reserved-Storage)
