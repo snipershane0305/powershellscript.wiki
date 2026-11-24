@@ -1,4 +1,4 @@
-This is a place to document the configurations the script sets and provide information about them.
+This is to document the configurations and changes the script makes and provide information about what they do and documentation to back them.
 
 **Read this before running the script.** It changes a lot of things and some of them can break features you use (printing, file sharing, remote desktop, WSL/Hyper-V, windows update, etc).
 
